@@ -1,0 +1,44 @@
+body {
+    font-family: Arial;
+    background: #f4f6f9;
+}
+
+.container {
+    width: 80%;
+    margin: 30px auto;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+table th, table td {
+    padding: 10px;
+    border: 1px solid #ddd;
+}
+
+table th {
+    background: #007bff;
+    color: white;
+}
+
+.btn {
+    padding: 6px 12px;
+    border-radius: 5px;
+    text-decoration: none;
+}
+
+.btn-primary { background: blue; color: white; }
+.btn-warning { background: orange; color: white; }
+.btn-danger { background: red; color: white; }
+.btn-success { background: green; color: white; }
+
+input {
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 10px;
+}
